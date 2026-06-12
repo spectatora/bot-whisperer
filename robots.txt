@@ -1,0 +1,7 @@
+# This site is a consenting research experiment. Crawlers welcome.
+User-agent: *
+Allow: /
+
+# The honeypot endpoint is intentionally crawlable.
+# (Well-behaved crawlers that respect nofollow may skip the hidden link;
+#  that difference is itself part of what we observe.)
